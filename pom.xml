@@ -92,6 +92,19 @@
             <groupId>org.noear</groupId>
             <artifactId>solon-web</artifactId>
         </dependency>
+        <!--    Nami-API插件-->
+        <dependency>
+            <groupId>org.noear</groupId>
+            <artifactId>nami</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.noear</groupId>
+            <artifactId>nami-coder-fastjson</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.noear</groupId>
+            <artifactId>nami-channel-http</artifactId>
+        </dependency>
     </dependencies>
     <build>
         <finalName>${project.artifactId}</finalName>
