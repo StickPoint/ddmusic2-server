@@ -2,6 +2,8 @@ nacos:
   group: USER_GROUP
   server-addr: 199.245.101.128:8848
   namespace: dev
+server:
+  port: 6601
 solon:
   env: dev
   app:
