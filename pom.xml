@@ -55,6 +55,10 @@
             <version>${mysql-connector.version}</version>
         </dependency>
         <dependency>
+            <groupId>com.zaxxer</groupId>
+            <artifactId>HikariCP</artifactId>
+        </dependency>
+        <dependency>
             <groupId>org.noear</groupId>
             <artifactId>solon-logging-logback</artifactId>
         </dependency>
@@ -92,7 +96,7 @@
                 <groupId>org.noear</groupId>
                 <artifactId>solon-maven-plugin</artifactId>
                 <configuration>
-                    <mainClass>com.ghost.yu.App</mainClass>
+                    <mainClass>com.ghost.yu.ddmusic.App</mainClass>
                 </configuration>
                 <version>${solon-main-version}</version>
             </plugin>
